@@ -1,6 +1,6 @@
 🇮🇹 [Leggi in italiano](README.it.md) · 🌐 [Website](https://www.steo.it/badwrite/)
 
-![logo](assets/logo.png)
+![logo](Assets/logo.png)
 
 # BadWrite
 
@@ -41,12 +41,12 @@ The model is trained with an initial prompt to work within a markdown editor, ma
 
 ## Screenshot
 
-![BadWrite - Editor](badwrite/editor.webp)
-![BadWrite - Explore Panel](badwrite/explorer.webp)
-![BadWrite - Focus mode](badwrite/focus.webp)
-![BadWrite - Preview](badwrite/preview.webp)
-![BadWrite - Spell Checker](badwrite/spell-checker.webp)
-![BadWrite - AI Panel](badwrite/ai.webp)
+![BadWrite - Editor](Assets/editor.webp)
+![BadWrite - Explore Panel](Assets/explorer.webp)
+![BadWrite - Focus mode](Assets/focus.webp)
+![BadWrite - Preview](Assets/preview.webp)
+![BadWrite - Spell Checker](Assets/spell-checker.webp)
+![BadWrite - AI Panel](Assets/ai.webp)
 
 ***
 
